@@ -39,6 +39,7 @@ rpm -qpR shoal-agent-0.7.1-1.noarch.rpm
 
 ## Building Server RPMs
 
+as root:
 ```
 git clone https://github.com/hep-gc/shoal.git
 cd shoal/shoal-server/

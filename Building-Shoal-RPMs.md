@@ -1,4 +1,4 @@
-Building RPMs for Shoal
+##Building RPMs for Shoal
 
 A script has been written to easily create an RPM for any module of the shoal system.
 

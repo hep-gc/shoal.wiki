@@ -1,3 +1,6 @@
+##this information is outdated for information on building shoal rpms please see the following:
+<link here>
+
 ## Building the client RPMs
 
 The client RPMs are built entirely by the python setup tools.

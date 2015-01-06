@@ -1,4 +1,4 @@
-##this information is outdated for information on building shoal rpms please see the following:
+##This information is outdated for information on building shoal rpms please see the following:
 https://github.com/hep-gc/shoal/wiki/Building-Shoal-RPMs
 
 ## Building the client RPMs

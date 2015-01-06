@@ -1,4 +1,4 @@
-##This information is Outdated!
+##This Information is Outdated!
 
 For information on building shoal rpms please see the following:
 

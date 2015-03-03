@@ -1,5 +1,3 @@
-##Shoal Provenience
-
 Shoal is developed by the University of Victoria High Energy Physics Research Computing Group and their collaborators.
 
 ##Components and Licensing

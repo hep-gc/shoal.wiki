@@ -11,7 +11,7 @@ Tools:
   
 Improvements (random order):  
 - The code is now hosted on cloudflare, no need to host it ourselves (openlayers - but might be a newer version with slightly different API. There was a reason why we stuck with this version, the example probably didn't work with the new API)  
-- Need to get dynamic updates - currently it asks shoal for a static list at the beginning and never updates  
+- Need to get dynamic updates - currently it asks shoal for a static list at the beginning and never updates; If the squid list is dynamic, will the map also be redraw everytime  
 - Get the requesters geoip working again, maybe could automate this via the geoip interface  
 - Filters for servers, and a stop updating button to control the order change constantly or not  
 - If we css the whole page, users could define their own look or not  

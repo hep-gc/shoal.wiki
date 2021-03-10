@@ -3,7 +3,7 @@
 2. Build the package `python3 -m build`  
 3. Got the package in `dist/{package_name}-{package_version}.tar.gz`  
   
-#### Test pip package with [local install](https://packaging.python.org/tutorials/installing-packages/#installing-from-local-archives):  
+#### Test pip package with [local install](https://packaging.python.org/tutorials/installing-packages/#installing-from-local-archives)  
 ```
 sudo python3 -m pip install {package_name}-{package_version}-1.0.0.tar.gz
 ```

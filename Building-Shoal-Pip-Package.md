@@ -1,6 +1,6 @@
 #### [Build pip package](https://packaging.python.org/tutorials/packaging-projects/)  
 1. Upgrade build `sudo python3 -m pip install --upgrade build`  
-2. Build the package `python3 -m build`  
+2. Build the package `sudo python3 -m build`  
 3. Got the package in `dist/{package_name}-{package_version}.tar.gz`  
   
 #### Test pip package with [local install](https://packaging.python.org/tutorials/installing-packages/#installing-from-local-archives)  

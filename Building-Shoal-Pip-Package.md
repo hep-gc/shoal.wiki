@@ -5,7 +5,7 @@
   
 #### Test pip package with [local install](https://packaging.python.org/tutorials/installing-packages/#installing-from-local-archives)  
 ```
-sudo python3 -m pip install {package_name}-{package_version}-1.0.0.tar.gz
+sudo python3 -m pip install {package_name}-{package_version}.tar.gz
 ```
   
 #### Upload to PyPi  

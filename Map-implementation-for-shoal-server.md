@@ -1,3 +1,5 @@
+After updated beaver to otter, the following mentioned vm no longer exists, but there is an image in otter called rc-shoal, which is the snapshot of this vm, could use it to boot a new one.  
+
 The map implementation for shoal-server is in the vm 206.12.154.123, could connect to the vm using the shared key (note: ssh is open on port 2200 for the world, port 22 only from within our two subnets.). The web demo could be found [here](http://206.12.154.123:9000/squids/longitude=-123&latitude=49).  
   
 Features:   
